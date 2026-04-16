@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Informe del Proyecto - Perfil Digital</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Segoe UI', Arial, sans-serif; background: linear-gradient(135deg, #1a1a2e, #16213e); color: #fff; padding: 40px; min-height: 100vh; }
+        .container { max-width: 900px; margin: 0 auto; }
+        h1 { text-align: center; color: #00d2ff; margin-bottom: 10px; font-size: 2.5rem; }
+        .subtitle { text-align: center; color: #888; margin-bottom: 40px; }
+        .section { background: rgba(255,255,255,0.05); border-radius: 15px; padding: 25px; margin-bottom: 20px; border: 1px solid rgba(255,255,255,0.1); }
+        h2 { color: #00d2ff; margin-bottom: 15px; font-size: 1.4rem; border-bottom: 2px solid #00d2ff; padding-bottom: 8px; display: inline-block; }
+        h3 { color: #fff; margin: 15px 0 10px; font-size: 1.1rem; }
+        ul { list-style: none; }
+        li { padding: 8px 0; border-bottom: 1px solid rgba(255,255,255,0.05); }
+        li:last-child { border-bottom: none; }
+        .tag { display: inline-block; background: #00d2ff; color: #000; padding: 3px 10px; border-radius: 20px; font-size: 0.8rem; margin-right: 5px; font-weight: bold; }
+        .feature { display: flex; align-items: center; gap: 10px; margin: 8px 0; }
+        .feature i { color: #00d2ff; width: 25px; }
+        .stat { display: flex; justify-content: space-around; text-align: center; margin-top: 20px; }
+        .stat-box { background: rgba(0,210,255,0.1); padding: 20px; border-radius: 10px; min-width: 150px; }
+        .stat-box h4 { font-size: 2rem; color: #00d2ff; }
+        .tree { background: #0f172a; padding: 20px; border-radius: 10px; font-family: monospace; white-space: pre; color: #00d2ff; overflow-x: auto; }
+        code { color: #00d2ff; }
+        .highlight { color: #f9d71c; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1><i class="fas fa-user-circle"></i> Informe del Proyecto</h1>
+        <p class="subtitle">Portafolio Personal Interactivo - Perfil Digital</p>
+
+        <div class="section">
+            <h2><i class="fas fa-folder"></i> Estructura del Proyecto</h2>
+            <div class="tree">
+proyectos/perfil-digital/
+├── index.html
+├── css/
+│   └── style.css
+├── js/
+│   └── script.js
+└── assets/
+    └── img/
+        ├── imagen_1.jpg
+        ├── imagen_2.jpg
+        ├── image_3.jpg
+        ├── image_4.jpg
+        ├── video_rick1.mp4
+        ├── rick_3.mp4
+        ├── rick_4.mp4
+        └── rick_5.mp4
+            </div>
+        </div>
+
+        <div class="section">
+            <h2><i class="fas fa-code"></i> Tecnologías Utilizadas</h2>
+            <div style="margin-top: 15px;">
+                <span class="tag">HTML5</span>
+                <span class="tag">CSS3</span>
+                <span class="tag">JavaScript (ES6+)</span>
+                <span class="tag">Font Awesome 6.0</span>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2><i class="fas fa-list-ul"></i> Características Implementadas</h2>
+            
+            <div class="feature"><i class="fas fa-spinner"></i> Pantalla de carga (Loader) con spinner animado</div>
+            <div class="feature"><i class="fas fa-pencil-alt"></i> Efecto de escritura automática (typing)</div>
+            <div class="feature"><i class="fas fa-arrow-down"></i> Barra de progreso de scroll</div>
+            <div class="feature"><i class="fas fa-mouse-pointer"></i> Cursor personalizado (dot + outline)</div>
+            <div class="feature"><i class="fas fa-moon"></i> Modo Oscuro (Dark Theme)</div>
+            <div class="feature"><i class="fas fa-hard-hat"></i> Modo Seguridad (tema industrial)</div>
+            <div class="feature"><i class="fas fa-cube"></i> Efecto 3D Tilt en tarjetas de habilidades</div>
+            <div class="feature"><i class="fas fa-chart-line"></i> Contador animado de estadísticas</div>
+            <div class="feature"><i class="fas fa-search"></i> Buscador de proyectos</div>
+            <div class="feature"><i class="fas fa-image"></i> Modal para ver imágenes en tamaño completo</div>
+            <div class="feature"><i class="fas fa-game"></i> Easter Egg: "Parker Mode" (escribir "parker")</div>
+            <div class="feature"><i class="fab fa-whatsapp"></i> Botón flotante de WhatsApp</div>
+            <div class="feature"><i class="fas fa-bars"></i> Menú lateral de navegación</div>
+        </div>
+
+        <div class="section">
+            <h2><i class="fas fa-layer-group"></i> Componentes UI</h2>
+            <ul>
+                <li><strong>Header:</strong> Barra superior con info de contacto y redes sociales</li>
+                <li><strong>Navigación:</strong> Menú con enlaces y botones de tema</li>
+                <li><strong>Hero Section:</strong> Sección principal con imagen y texto</li>
+                <li><strong>Accesos Rápidos:</strong> Iconos circulares de navegación</li>
+                <li><strong>Galería de Proyectos:</strong> Cards con imágenes yfigcaption</li>
+                <li><strong>Skills Grid:</strong> Tarjetas 3D con barras de progreso</li>
+                <li><strong>Estadísticas:</strong> Contadores animados</li>
+                <li><strong>Sidebar:</strong> Menú lateral de navegación rápida</li>
+                <li><strong>Footer:</strong> Pie de página con copyright</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2><i class="fas fa-chart-pie"></i> Estadísticas del Proyecto</h2>
+            <div class="stat">
+                <div class="stat-box">
+                    <h4>150</h4>
+                    <p>Líneas de Código</p>
+                </div>
+                <div class="stat-box">
+                    <h4>13+</h4>
+                    <p>Funcionalidades</p>
+                </div>
+                <div class="stat-box">
+                    <h4>3</h4>
+                    <p>Temas Visuales</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2><i class="fas fa-lightbulb"></i> Recomendaciones</h2>
+            <ul>
+                <li>Los enlaces en el sidebar (.asp) no funcionan - deberían ser internos o eliminarse</li>
+                <li>Agregar datos de contacto reales en los enlaces sociales</li>
+                <li>Completar la funcionalidad del modal con caption</li>
+                <li>Agregar más proyectos a la galería</li>
+                <li>Considerar hacer el sitio responsive para móviles</li>
+            </ul>
+        </div>
+    </div>
+</body>
+</html>

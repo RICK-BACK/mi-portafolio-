@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mi Perfil Profesional | Interactivo</title>
+    <link rel="icon" type="image/x-icon" href="img/favicon.ico">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="progress-container"><div id="progress-bar"></div></div>
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+
+    <div id="loader">
+        <div class="spinner"></div>
+        <img src="img/imagen_1.jpg" alt="Perfil" class="img-loader">
+    </div>
+
+    <header>
+        <div class="top-bar">
+            <div class="top-bar-container">
+                <div class="vertical-divider"></div>
+            
+                <div class="vertical-divider"></div>
+            </div>
+        </div>
+
+        <div class="nav-container">
+            <div class="logo-section"><h1 class="main-logo">perfil<span>digital</span></h1></div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="#">Inicio</a></li>
+                    <li><a href="#proyectos">Proyectos</a></li>
+                    <li><a href="#habilidades">Habilidades</a></li>
+                    <li><a href="#" id="dark-mode-toggle" title="Modo Oscuro"><i class="fas fa-moon"></i></a></li>
+                    <li><a href="#" id="security-mode-toggle" title="Modo Seguridad"><i class="fas fa-hard-hat"></i></a></li>
+                    <li><a href="#" onclick="toggleMiCV()" title="Ver CV"><i class="fas fa-file-alt"></i></a></li>
+                </ul>
+            </nav>
+            <div class="search-box">
+                <input type="text" id="inputBusqueda" placeholder="Buscar proyecto...">
+                <button id="btnBuscar"><i class="fas fa-search"></i></button>
+            </div>
+        </div>
+        </div>
+    </header>
+
+    <main>
+        <nav class="nav-central">
+            <div class="nav-central-container">
+                <ul>
+                    <li><a href="#inicio" class="nav-link"><i class="fas fa-home"></i> Inicio</a></li>
+                    <li><a href="#sobre-mi" class="nav-link"><i class="fas fa-user"></i> Sobre Mí</a></li>
+                    <li><a href="#habilidades" class="nav-link"><i class="fas fa-trophy"></i> Habilidades</a></li>
+                    <li><a href="#programacion" class="nav-link" onclick="toggleProgramacion()"><i class="fas fa-code"></i> Programación</a></li>
+                    <li><a href="#" class="nav-link" onclick="toggleSistemaOperativo()"><i class="fas fa-laptop-code"></i> Sistema Operativo</a></li>
+                    <li><a href="#" class="nav-link" onclick="toggleMiCV()"><i class="fas fa-file-alt"></i> CV</a></li>
+                </ul>
+            </div>
+        </nav>
+
+        <section id="inicio" class="hero-section">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1>Bienvenid@ a mi Perfil</h1>
+                    <p id="typing-text" style="min-height: 1.5em;"></p>
+                     <a href="#proyectos" class="btn-hero">MIS PROYECTOS →</a>
+                </div>
+                <div class="hero-image-placeholder">
+                    <img src="img/imagen_1.jpg" alt="Perfil" class="img-hero">
+                </div>
+            </div>
+        </section>
+
+        
+
+        <div class="content-wrapper">
+            <h2 id="proyectos" class="titulo-seccion">Mis Proyectos</h2>
+        </div>
+
+        <section id="habilidades" class="content-wrapper">
+            <h2 class="titulo-seccion">Dominio Técnico</h2>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <i class="fab fa-python"></i>
+                    <h3>Programación</h3>
+                    <p>Python & Java</p>
+                    <div class="skill-bar"><div class="skill-per" data-width="85%"></div></div>
+                </div>
+                <div class="skill-card clickable" onclick="toggleSeguridad()">
+                    <i class="fas fa-shield-alt"></i>
+                    <h3>Seguridad Industrial</h3>
+                    <p>Protocolos, EPP y redes</p>
+                    <div class="skill-bar"><div class="skill-per" data-width="90%"></div></div>
+                    <span class="toggle-icon"><i class="fas fa-chevron-down"></i></span>
+                </div>
+                <div id="seguridad-content" class="seguridad-content">
+                    <h3 class="subtitulo-seccion"><i class="fas fa-tools"></i> Conocimientos</h3>
+                    <ul class="lista-conocimientos">
+                        <li>Protocolos de seguridad laboral</li>
+                        <li>Manejo de equipos de protección personal (EPP)</li>
+                        <li>Identificación de riesgos laborales</li>
+                        <li>Planes de contingencia y emergencia</li>
+                        <li>Seguridad básica en redes</li>
+                        <li>Señalización de áreas de riesgo</li>
+                    </ul>
+                </div>
+                <div class="skill-card clickable" onclick="toggleMultimedia()">
+                    <i class="fas fa-clapperboard"></i>
+                    <h3>Multimedia</h3>
+                    <p>Diseño & Edición</p>
+                    <div class="skill-bar"><div class="skill-per" data-width="75%"></div></div>
+                    <span class="toggle-icon"><i class="fas fa-chevron-down"></i></span>
+                </div>
+            </div>
+        </section>
+
+        <section id="programacion" class="content-wrapper">
+            <h2 class="titulo-seccion clickable" onclick="toggleProgramacion()">
+                <i class="fas fa-code"></i> Lenguajes de Programación
+                <span class="toggle-icon"><i class="fas fa-chevron-down"></i></span>
+            </h2>
+            <div id="programacion-content" class="programming-grid">
+                <div class="prog-card">
+                    <i class="fab fa-python"></i>
+                    <span class="prog-name">Python</span>
+                    <div class="prog-bar"><div class="prog-per" data-width="90%"></div></div>
+                    <span class="prog-percent">90%</span>
+                </div>
+                <div class="prog-card">
+                    <i class="fab fa-java"></i>
+                    <span class="prog-name">Java</span>
+                    <div class="prog-bar"><div class="prog-per" data-width="80%"></div></div>
+                    <span class="prog-percent">80%</span>
+                </div>
+                <div class="prog-card">
+                    <i class="fab fa-js"></i>
+                    <span class="prog-name">JavaScript</span>
+                    <div class="prog-bar"><div class="prog-per" data-width="75%"></div></div>
+                    <span class="prog-percent">75%</span>
+                </div>
+                <div class="prog-card">
+                    <i class="fab fa-html5"></i>
+                    <span class="prog-name">HTML</span>
+                    <div class="prog-bar"><div class="prog-per" data-width="95%"></div></div>
+                    <span class="prog-percent">95%</span>
+                </div>
+                <div class="prog-card">
+                    <i class="fab fa-css3-alt"></i>
+                    <span class="prog-name">CSS</span>
+                    <div class="prog-bar"><div class="prog-per" data-width="85%"></div></div>
+                    <span class="prog-percent">85%</span>
+                </div>
+                <div class="prog-card">
+                    <i class="fas fa-database"></i>
+                    <span class="prog-name">SQL</span>
+                    <div class="prog-bar"><div class="prog-per" data-width="70%"></div></div>
+                    <span class="prog-percent">70%</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="estadisticas-perfil">
+            <div class="stat-item"><i class="fas fa-check-double"></i><h3 data-target="16">0</h3><p>Proyectos</p></div>
+            <div class="stat-item"><i class="fas fa-star"></i><h3 data-target="100">0</h3><p>Calidad %</p></div>
+            <div class="stat-item"><i class="fas fa-calendar-alt"></i><h3 data-target="2026">0</h3><p>Edición</p></div>
+        </section>
+
+        <section id="sobre-mi" class="content-wrapper">
+            <h2 class="titulo-seccion"><i class="fas fa-user"></i> Sobre Mí</h2>
+            <div class="sobre-mi-content">
+                <p>Estudiante de desarrollo de software enfocado en el desarrollo web. Construyendo proyectos y fortaleciendo mis habilidades en programación.</p>
+                
+                <h3 class="subtitulo-seccion"><i class="fas fa-star"></i> Cualidades</h3>
+                <div class="testimonios-grid">
+                    <div class="testimonio-card">
+                        <p>"Destaca por su responsabilidad y compromiso en cada proyecto."</p>
+                        <span>- Formación académica</span>
+                    </div>
+                    <div class="testimonio-card">
+                        <p>"Tiene buena capacidad de adaptación y trabajo en equipo."</p>
+                        <span>- Compañero de estudio</span>
+                    </div>
+                    <div class="testimonio-card">
+                        <p>"Aprende rápido y busca mejorar constantemente."</p>
+                        <span>- Desarrollo personal</span>
+                    </div>
+                </div>
+
+                <h3 class="subtitulo-seccion"><i class="fas fa-quote-right"></i> Recomendaciones</h3>
+                <div class="testimonios-grid">
+                    <div class="testimonio-card">
+                        <p>"Excelente profesional, entrega proyectos de alta calidad dentro del plazo establecido."</p>
+                        <span>- Cliente satisfecho</span>
+                    </div>
+                    <div class="testimonio-card">
+                        <p>"Gran capacidad de adaptación y trabajo en equipo. Recomendado al 100%."</p>
+                        <span>- Compañero de proyecto</span>
+                    </div>
+                    <div class="testimonio-card">
+                        <p>"Creativo, responsable y comprometido con cada detalle del trabajo."</p>
+                        <span>- Colaborador</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="multimedia-gallery" class="content-wrapper" style="display: none;">
+            <h2 class="titulo-seccion"><i class="fas fa-clapperboard"></i> Galería Multimedia</h2>
+            <div class="galeria-completa">
+                <figure class="card-proyecto">
+                    <img src="img/image_3.jpg" alt="foto" class="img img-galeria" data-descripcion="Kerly 🐶 - Mi perro, muy especial para mí. Le encantaba jugar y siempre estaba lleno de energía.">
+                    <figcaption>FOTO 1</figcaption>
+                </figure>
+                <figure class="card-proyecto">
+                    <img src="img/image_4.jpg" alt="foto" class="img img-galeria" data-descripcion="Momentos con Kerly - Un compañero muy cariñoso y único, que siempre alegraba mis días.">
+                    <figcaption>FOTO 2</figcaption>
+                </figure>
+                <video class="video-card" controls data-descripcion="Mi primer video editado - Uno de mis primeros proyectos de edición. Tuvo buena aceptación y me motivó a seguir mejorando.">
+                    <source src="img/rick_3.mp4" type="video/mp4">
+                </video>
+                <video class="video-card" controls data-descripcion="Logro deportivo 🏆 - Reconocimiento como mejor jugador en la Copa Perú.">
+                    <source src="img/rick_4.mp4" type="video/mp4">
+                </video>
+                <video class="video-card" controls data-descripcion="Kerly en acción 🐾 - Le encantaba jugar y correr. Siempre lleno de vida y energía.">
+                    <source src="img/rick_5.mp4" type="video/mp4">
+                </video>
+            </div>
+        </section>
+
+        <section id="sistema-operativo" class="content-wrapper" style="display: none;">
+            <h2 class="titulo-seccion"><i class="fas fa-laptop-code"></i> Sistema Operativo</h2>
+            <div class="so-grid">
+                <div class="so-card">
+                    <i class="fab fa-windows"></i>
+                    <h3>Windows</h3>
+                    <p>Entorno principal de desarrollo</p>
+                </div>
+                <div class="so-card">
+                    <i class="fab fa-linux"></i>
+                    <h3>Linux</h3>
+                    <p>Manejo básico de distribuciones</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="mi-cv" class="content-wrapper" style="display: none;">
+            <h2 class="titulo-seccion"><i class="fas fa-file-alt"></i> Curriculum Vitae</h2>
+            <div class="cv-container">
+                <button onclick="descargarCV()" class="btn-descargar-cv">
+                    <i class="fas fa-download"></i> DESCARGAR CV
+                </button>
+                <div class="cv-section">
+                    <h3><i class="fas fa-id-card"></i> DATOS PERSONALES</h3>
+                    <p><strong>Nombre completo:</strong> Erick Silva Ayquipa</p>
+                    <p><strong>Edad:</strong> 18 años</p>
+                    <p><strong>Teléfono:</strong> 913231176</p>
+                    <p><strong>Correo electrónico:</strong> ericksilvaayquipa@gmail.com</p>
+                    <p><strong>Dirección:</strong> Arequipa, Perú</p>
+                </div>
+
+                <div class="cv-section">
+                    <h3><i class="fas fa-user-tie"></i> PERFIL PROFESIONAL</h3>
+                    <p>Estudiante de desarrollo de software enfocado en el desarrollo web. Construyendo proyectos y fortaleciendo mis habilidades en programación.</p>
+                </div>
+
+                <div class="cv-section">
+                    <h3><i class="fas fa-graduation-cap"></i> FORMACIÓN ACADÉMICA</h3>
+                    <p><strong>SENATI</strong></p>
+                    <p>Carrera: Tecnologías de la Información / Programación Web</p>
+                    <p>Año: En curso</p>
+                </div>
+
+                <div class="cv-section">
+                    <h3><i class="fas fa-star"></i> HABILIDADES</h3>
+                    <div class="cv-skills">
+                        <span class="skill-tag">HTML5, CSS3 y JavaScript</span>
+                        <span class="skill-tag">Python</span>
+                        <span class="skill-tag">Diseño web responsive</span>
+                        <span class="skill-tag">Manejo básico de Git</span>
+                        <span class="skill-tag">Seguridad Industrial</span>
+                        <span class="skill-tag">Resolución de problemas</span>
+                        <span class="skill-tag">Trabajo en equipo</span>
+                        <span class="skill-tag">Aprendizaje autónomo</span>
+                    </div>
+                </div>
+
+                <div class="cv-section">
+                    <h3><i class="fas fa-folder-open"></i> PROYECTOS</h3>
+                    <p><strong>EcoMarket (Proyecto Web)</strong><br>Rediseño y optimización de una página web aplicando diseño responsive y mejoras en la experiencia del usuario.</p>
+                    <p><strong>Sistema de Gestión Hospitalaria (Java)</strong><br>Desarrollo de un sistema modular para gestión de pacientes, citas y registros médicos.</p>
+                    <p><strong>Página web de películas (en desarrollo)</strong><br>Creación de una plataforma para visualizar información de películas.</p>
+                </div>
+
+                <div class="cv-section">
+                    <h3><i class="fas fa-language"></i> IDIOMAS</h3>
+                    <p>Español: Nativo</p>
+                    <p>Quechua: Básico</p>
+                    <p>Inglés: Básico / Intermedio</p>
+                </div>
+
+                <div class="cv-section">
+                    <h3><i class="fas fa-briefcase"></i> EXPERIENCIA LABORAL</h3>
+                    <p>Sin experiencia laboral formal, con desarrollo de proyectos académicos y personales en programación.</p>
+                </div>
+
+                <div class="cv-section">
+                    <h3><i class="fas fa-quote-right"></i> REFERENCIAS</h3>
+                    <p>Disponibles a solicitud.</p>
+                </div>
+            </div>
+        </section>
+
+    <div id="modalImagen" class="modal">
+        <span class="cerrar-modal">&times;</span>
+        <img class="modal-content" id="imgFull">
+        <div id="caption-modal"></div>
+    </div>
+
+    <footer class="main-footer">
+        <div class="social-footer">
+            <a href="https://www.facebook.com/share/1DnezFJwpg/" target="_blank" class="social-btn facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://www.instagram.com/silvaayquipa?igsh=NDY4bWd4b3c0cDN6" target="_blank" class="social-btn instagram"><i class="fab fa-instagram"></i></a>
+            <a href="https://www.tiktok.com/@ministerio.de.dota2?_r=1&_t=ZS-95XHV3gwpu8" target="_blank" class="social-btn tiktok"><i class="fab fa-tiktok"></i></a>
+            <a href="https://wa.me/51913231176" target="_blank" class="social-btn whatsapp"><i class="fab fa-whatsapp"></i></a>
+        </div>
+        <p>&copy; 2026 Perfil Digital | Desarrollado con JavaScript</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

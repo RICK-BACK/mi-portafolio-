@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mi Perfil Profesional | Interactivo</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div id="progress-container"><div id="progress-bar"></div></div>
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+
+    <div id="loader">
+        <div class="spinner"></div>
+        <h2 class="logo-loader">perfil<span>digital</span></h2>
+    </div>
+
+    <a href="#" class="whatsapp-float" target="_blank"><i class="fab fa-whatsapp"></i></a>
+
+    <header>
+        <div class="top-bar">
+            <div class="top-bar-container">
+                <div class="contact-info">
+                    <span class="label">PERFIL DIGITAL</span>
+                    <a href="#" class="phone">2026-PORTAFOLIO</a>
+                </div>
+                <div class="vertical-divider"></div>
+                <div class="social-icons">
+                    <a href="#" class="icon"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="icon"><i class="fab fa-youtube"></i></a>
+                    <a href="#" class="icon"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+                <div class="vertical-divider"></div>
+                <div class="top-link-derecha">
+                    <a href="#">Portal de Mi CV <i class="fas fa-search"></i></a>
+                </div>
+            </div>
+        </div>
+
+        <div class="nav-container">
+            <div class="logo-section"><h1 class="main-logo">perfil<span>digital</span></h1></div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="#">Inicio</a></li>
+                    <li><a href="#proyectos">Proyectos</a></li>
+                    <li><a href="#habilidades">Habilidades</a></li>
+                    <li><a href="#" id="dark-mode-toggle" title="Modo Oscuro"><i class="fas fa-moon"></i></a></li>
+                    <li><a href="#" id="security-mode-toggle" title="Modo Seguridad"><i class="fas fa-hard-hat"></i></a></li>
+                </ul>
+            </nav>
+            <div class="search-box">
+                <input type="text" id="inputBusqueda" placeholder="Buscar proyecto...">
+                <button id="btnBuscar"><i class="fas fa-search"></i></button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <aside class="sidebar-practica">
+            <div class="sidebar-header">
+                <i class="fas fa-th-list"></i> NAVEGACIÓN RÁPIDA
+            </div>
+            <ul>
+                <li><a href="default.asp"><i class="fas fa-home"></i> Home</a></li>
+                <li><a href="news.asp"><i class="fas fa-newspaper"></i> News</a></li>
+                <li><a href="contact.asp"><i class="fas fa-envelope"></i> Contact</a></li>
+                <li><a href="about.asp"><i class="fas fa-info-circle"></i> About</a></li>
+            </ul>
+        </aside>
+
+        <section class="hero-section">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1>Bienvenid@ a mi Perfil</h1>
+                    <p id="typing-text" style="min-height: 1.5em;"></p>
+                    <a href="#proyectos" class="btn-hero">CONOCE MÁS</a>
+                </div>
+                <div class="hero-image-placeholder">
+                    <img src="assets/img/imagen_1.jpg" alt="Perfil" class="img-hero">
+                </div>
+            </div>
+        </section>
+
+        <section class="accesos-rapidos">
+            <div class="acceso-item"><div class="icono-circular"><i class="fas fa-user-tie"></i></div><p>SOBRE MÍ</p></div>
+            <div class="acceso-item"><div class="icono-circular"><i class="fas fa-laptop-code"></i></div><p>PROYECTOS</p></div>
+            <div class="acceso-item"><div class="icono-circular"><i class="fas fa-award"></i></div><p>LOGROS</p></div>
+            <div class="acceso-item"><div class="icono-circular"><i class="fas fa-envelope-open-text"></i></div><p>MI CV</p></div>
+        </section>
+
+        <div class="content-wrapper">
+            <h2 id="proyectos" class="titulo-seccion">Proyectos Recientes</h2>
+            <section class="videocontainer">
+                <figure class="card-proyecto">
+                    <img src="assets/img/imagen_1.jpg" alt="proyecto" class="img img-galeria">
+                    <figcaption>DISEÑO MULTIMEDIA</figcaption>
+                </figure>
+                <figure class="card-proyecto">
+                    <img src="assets/img/imagen_2.jpg" alt="proyecto" class="img img-galeria">
+                    <figcaption>DESARROLLO WEB</figcaption>
+                </figure>
+            </section>
+        </div>
+
+        <section id="habilidades" class="content-wrapper">
+            <h2 class="titulo-seccion">Dominio Técnico</h2>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <i class="fab fa-python"></i>
+                    <h3>Programación</h3>
+                    <p>Python & Java</p>
+                    <div class="skill-bar"><div class="skill-per" data-width="85%"></div></div>
+                </div>
+                <div class="skill-card">
+                    <i class="fas fa-shield-alt"></i>
+                    <h3>Seguridad</h3>
+                    <p>Industrial & EPP</p>
+                    <div class="skill-bar"><div class="skill-per" data-width="90%"></div></div>
+                </div>
+                <div class="skill-card">
+                    <i class="fas fa-clapperboard"></i>
+                    <h3>Multimedia</h3>
+                    <p>Diseño & Edición</p>
+                    <div class="skill-bar"><div class="skill-per" data-width="75%"></div></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="estadisticas-perfil">
+            <div class="stat-item"><i class="fas fa-check-double"></i><h3 data-target="15">0</h3><p>Proyectos</p></div>
+            <div class="stat-item"><i class="fas fa-star"></i><h3 data-target="100">0</h3><p>Calidad %</p></div>
+            <div class="stat-item"><i class="fas fa-calendar-alt"></i><h3 data-target="2026">0</h3><p>Edición</p></div>
+        </section>
+    </main>
+
+    <div id="modalImagen" class="modal">
+        <span class="cerrar-modal">&times;</span>
+        <img class="modal-content" id="imgFull">
+        <div id="caption-modal"></div>
+    </div>
+
+    <footer class="main-footer">
+        <p>&copy; 2026 Perfil Digital | Desarrollado con JavaScript</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
